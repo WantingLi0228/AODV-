@@ -1,0 +1,6 @@
+TotalInitialEnergyJ,30421.9
+TotalRemainingEnergyJ,20570.6
+MinRemainingEnergyJ,279.179
+AvgThroughputKbps,12.2838
+AvgDelayMs,99.0242
+ReceivedPackets,487
